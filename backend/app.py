@@ -13,8 +13,6 @@ from services.plant_analisys import analyze_plant
 from services.chat import chat_with_plant
 
 
-load_dotenv()
-
 app = Flask(__name__)
 
 # Maximum request size: 10 MB
