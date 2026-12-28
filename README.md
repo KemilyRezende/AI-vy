@@ -1,4 +1,4 @@
-# AI·vy 🌱
+# AI·vy 
 
 **Get to know your plant. Help it thrive.**
 
