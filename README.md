@@ -1,4 +1,4 @@
-# AI·vy 
+# AI·vy 🌱
 
 **Get to know your plant. Help it thrive.**
 
@@ -10,6 +10,14 @@ AI·vy is an AI-powered plant identification and care assistant. Upload a plant 
 - **Care Recommendations:** Get information about lighting, watering, temperature, and pet safety.
 - **AI Chat:** Ask questions and receive personalized plant care guidance.
 - **Web Search:** Retrieve additional information through Tavily when needed.
+
+## Demo
+
+[Watch the demo](demo/aivy-demo.mp4)
+
+*Note: Waiting times have been shortened through video editing. Actual response times may vary depending on the AI model and external services.*
+
+Screenshots of the desktop and mobile interfaces are available in [`demo/screenshots/`](demo/screenshots/).
 
 ## Technologies
 
@@ -31,6 +39,10 @@ AIvy/
 │   ├── src/
 │   ├── public/
 │   └── package.json
+│
+├── demo/
+│   ├── aivy-demo.mp4
+│   └── screenshots/
 │
 ├── .gitignore
 └── README.md
